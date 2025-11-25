@@ -1,0 +1,19 @@
+#include<stdio.h>
+#include<math.h>
+float area(float ,float,float);
+void main()
+{
+	float a,b,c;
+	printf("Enter the value of sides:\n");
+	scanf("%f %f %f",&a,&b,&c);
+	float are=area(a,b,c);
+	printf("Area of triangle:%f\n",are);
+
+}
+float area(float a,float b,float c)
+{
+	float s=(a+b+c)/2.0;
+	float p=s*(s-a)*(s-b)*(s-c);
+	float ar=pow(p,0.5);
+	return ar;
+}
